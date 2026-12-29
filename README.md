@@ -1,6 +1,7 @@
 # Doka Friends Panel ❤️
 
-A customizable Friends Panel plugin for Vencord.
+A fully customizable Friends Panel plugin for quick tagging and seeing on/offline status
+of your friends in servers - made for Vencord
 
 ## Features
 
