@@ -1,6 +1,3 @@
-# DokaFriendsPanel
-A customizable friends panel plugin for Vencord.
-
 # Doka Friends Panel ❤️
 
 A customizable Friends Panel plugin for Vencord.
