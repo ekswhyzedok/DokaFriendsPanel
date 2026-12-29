@@ -37,10 +37,9 @@ Not affiliated with the official Vencord project.
 
 ## Screenshots
 
-![Screenshot 1](Screenshot_1.png)
+![Screenshot 1](Screenshot_1.png) ![Screenshot 4](Screenshot_4.png)
 ![Screenshot 2](Screenshot_2.png)
 ![Screenshot 3](Screenshot_3.png)
-![Screenshot 4](Screenshot_4.png)
 ![Screenshot 5](Screenshot_5.png)
 ![Screenshot 6](Screenshot_6.png)
 ![Screenshot 7](Screenshot_7.png)
