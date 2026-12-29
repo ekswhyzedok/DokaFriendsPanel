@@ -17,7 +17,7 @@ A customizable Friends Panel plugin for Vencord.
 1. Download the repository as a ZIP file.
 2. Extract the ZIP.
 3. Copy the `DokaFriendsPanel` folder into your Vencord `src/userplugins/` directory.
-4. open cmd in `Vencord` by selecting that folder and typing "cmd" in the directory line above.
+4. Open your Vencord folder in File Explorer. Click the address bar, type cmd, and press Enter.
 5. Run `pnpm build`.
 6. Run `pnpm inject`.
 7. Restart Discord.
